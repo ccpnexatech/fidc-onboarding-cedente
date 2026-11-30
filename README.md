@@ -5,7 +5,9 @@
 [![check](https://github.com/ccpnexatech/fidc-onboarding-cedente/actions/workflows/check.yml/badge.svg)](https://github.com/ccpnexatech/fidc-onboarding-cedente/actions/workflows/check.yml)
 [![pages](https://github.com/ccpnexatech/fidc-onboarding-cedente/actions/workflows/pages.yml/badge.svg)](https://ccpnexatech.github.io/fidc-onboarding-cedente/)
 
-Onboarding digital de remessas de recebíveis em um FIDC simulado: do levantamento de requisitos à API homologada e conciliada com a custódia.
+Onboarding digital de remessas de recebíveis em um FIDC simulado: do levantamento de requisitos a uma API de remessa testada contra o próprio contrato, com conciliação simulada com a custódia.
+
+**Status: em andamento.** Discovery, contrato OpenAPI, mock, homologação automatizada (Postman/Newman) e conciliação SQL estão prontos e verdes no CI. Faltam validar 6 premissas com quem opera FIDC ([`premissas.md`](premissas.md)) e tratar o que o mock simplifica (autenticação, concorrência, grupo econômico, registradora). Não é um sistema em produção.
 
 **Documentação:** [ccpnexatech.github.io/fidc-onboarding-cedente](https://ccpnexatech.github.io/fidc-onboarding-cedente/) · **Referência da API:** [site/api.html](https://ccpnexatech.github.io/fidc-onboarding-cedente/site/api.html) · **Quadro:** [GitHub Project](https://github.com/users/ccpnexatech/projects/1) · [English](README.en.md)
 
