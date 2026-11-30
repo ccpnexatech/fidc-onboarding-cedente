@@ -3,7 +3,9 @@
 [![check](https://github.com/ccpnexatech/fidc-onboarding-cedente/actions/workflows/check.yml/badge.svg)](https://github.com/ccpnexatech/fidc-onboarding-cedente/actions/workflows/check.yml)
 [![pages](https://github.com/ccpnexatech/fidc-onboarding-cedente/actions/workflows/pages.yml/badge.svg)](https://ccpnexatech.github.io/fidc-onboarding-cedente/)
 
-Digital onboarding of receivables batches into a simulated Brazilian credit-receivables fund (FIDC): from requirements discovery to a certified API reconciled against the custodian.
+Digital onboarding of receivables batches into a simulated Brazilian credit-receivables fund (FIDC): from requirements discovery to a batch API tested against its own contract, with simulated reconciliation against the custodian.
+
+**Status: in progress.** Discovery, OpenAPI contract, mock, automated acceptance testing (Postman/Newman) and SQL reconciliation are done and green in CI. Still open: validating 6 assumptions with people who operate FIDCs ([`premissas.md`](premissas.md)) and handling what the mock simplifies (authentication, concurrency, economic group, registrar). This is not a production system.
 
 **Docs:** [ccpnexatech.github.io/fidc-onboarding-cedente](https://ccpnexatech.github.io/fidc-onboarding-cedente/) · **API reference:** [site/api.html](https://ccpnexatech.github.io/fidc-onboarding-cedente/site/api.html) · **Board:** [GitHub Project](https://github.com/users/ccpnexatech/projects/1) · [Português](README.md)
 
